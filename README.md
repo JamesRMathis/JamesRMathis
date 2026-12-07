@@ -1,9 +1,11 @@
 ### Hey, I'm James Mathis 👋
-I'm an amateur software developer hoping to eventually go pro. My stats may not be super impressive, but I have various other projects off of GitHub that I'm currently working on!
+I'm a computer science student with a concentration in cybersecurity and minors in math and physics. I have experience developing software ranging from full stack web applications to cybersecurity and cryptography puzzles.
+
+I am currently the Vice President of the University of Arkansas CyberHogs RSO.
 
 My strongest language is most certainly Python, with Javascript being a close second.
 
-[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=JamesRMathis)](https://github.com/anuraghazra/github-readme-stats)
+[![My GitHub stats](https://github-stats-extended.vercel.app/api?username=JamesRMathis)](https://github.com/stats-organization/github-stats-extended)
 
 <!--
 **JamesRMathis/JamesRMathis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
